@@ -1,0 +1,36 @@
+
+# Github pages 默认支持的主题：https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
+
+#  theme: jekyll-theme-architect
+#  theme: jekyll-theme-cayman
+#  theme: jekyll-theme-dinky
+#  theme: jekyll-theme-hacker
+#  theme: jekyll-theme-leap-day
+#  theme: jekyll-theme-merlot
+#  theme: jekyll-theme-midnight
+#  theme: jekyll-theme-minima
+#  theme: jekyll-theme-minimal
+#  theme: jekyll-theme-modernist
+#  theme: jekyll-theme-slate
+#  theme: jekyll-theme-tactile
+#  theme: jekyll-theme-time-machine
+
+# 第三方主题添加方式：
+# remote_theme: 作者名/仓库名
+
+# remote_theme: cotes2020/jekyll-theme-chirpy
+# remote_theme: mmistakes/minimal-mistakes
+# remote_theme: daattali/beautiful-jekyll
+# remote_theme: pixyll/pixyll
+# remote_theme: just-the-docs/just-the-docs
+# remote_theme: academicpages/academicpages.github.io
+# remote_theme: alshedivat/al-folio
+# remote_theme: hyde/hyde
+# remote_theme: poole/lanyon
+# remote_theme: kitian616/jekyll-TeXt-theme
+# remote_theme: sylhare/Type-on-Strap
+# remote_theme: mmistakes/minimal-mistakes
+
+# 从以上收集里复制出来正在使用主题：
+
+remote_theme: mmistakes/minimal-mistakes
