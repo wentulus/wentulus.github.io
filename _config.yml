@@ -37,3 +37,7 @@ remote_theme: mmistakes/minimal-mistakes
 
 plugins:
   - jekyll-include-cache
+
+
+# 配合搜索页
+search: true
