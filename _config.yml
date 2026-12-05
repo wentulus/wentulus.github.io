@@ -1,4 +1,19 @@
 
+title: wentulus
+description: 我的个人网站
+url: "https://wentulus.github.io"
+locale: "zh-CN"
+
+author:
+  name: "wentulus"
+  avatar: "/assets/images/avatar.png"
+  bio: "一句话简介"
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/wentulus"
+
+      
 # Github pages 默认支持的主题：https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
 
 #  theme: jekyll-theme-architect
@@ -36,8 +51,17 @@
 remote_theme: mmistakes/minimal-mistakes
 
 plugins:
+# /minimal-mistakes主题插件用到
   - jekyll-include-cache
-
+# sitemap插件
+  - jekyll-sitemap
+# feed插件
+  - jekyll-feed
 
 # 配合搜索页
 search: true
+
+# 换皮肤，可选值：default、air、dark、mint、plum、sunrise、dirt、contrast
+minimal_mistakes_skin: "default"
+
+
