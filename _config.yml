@@ -15,8 +15,8 @@
 #  theme: jekyll-theme-tactile
 #  theme: jekyll-theme-time-machine
 
-# 第三方主题添加方式：
-# remote_theme: 作者名/仓库名
+# 第三方主题添加方式：remote_theme: 作者名/仓库名
+# 使用注意：部分第三方主题可能使用了其它插件，显式声明需要加载这个插件才能正常
 
 # remote_theme: cotes2020/jekyll-theme-chirpy
 # remote_theme: mmistakes/minimal-mistakes
@@ -34,3 +34,6 @@
 # 从以上收集里复制出来正在使用主题：
 
 remote_theme: mmistakes/minimal-mistakes
+
+plugins:
+  - jekyll-include-cache
