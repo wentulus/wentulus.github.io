@@ -8,3 +8,7 @@
 4. 仓库根目录--add file--_config.yml--并在其中添加主题（请参考本仓库里_config.yml文件）--右上角 commit changes
 5. 仓库根目录--add file-- index.md（编辑时注意内部格式）--右上角 commit changes
 6. 仓库根目录-add file--文件名输入框输入_posts/2026-12-05-my-first-post.md--如此就建立了_posts文件夹和第一份post（编辑post时注意格式）--右上角 commit changes
+
+# Github pages 文档
+
+[Github pages](https://github.com/wentulus/test/settings/pages)
