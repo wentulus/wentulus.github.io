@@ -1,6 +1,8 @@
 ---
-layout: page
-title: "关于我"
+title: "关于"
+permalink: /about/
+layout: single
+author_profile: true
 ---
 
-你好，这是我的个人网站。我正在学习使用GitHub Pages。
+test
